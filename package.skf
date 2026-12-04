@@ -1,0 +1,10 @@
+пакет {
+    имя = "skyforge-exe"
+    версия = "1.0.0"
+    автор = "skytech-alt"
+    описание = "Компиляция и упаковка .skf скриптов в автономные .exe файлы"
+    репозиторий = "https://github.com/skytech-alt/skyforge-exe"
+    точка_входа = "code/main.skf"
+    теги = ["exe", "сборка", "компилятор", "pyinstaller", "деплой"]
+    лицензия = "MIT"
+}
