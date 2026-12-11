@@ -1,6 +1,6 @@
 пакет {
     имя = "skyforge-exe"
-    версия = "1.0.5"
+    версия = "1.0.6"
     автор = "skytech-alt"
     описание = "Компиляция и упаковка .skf скриптов в автономные .exe файлы"
     репозиторий = "https://github.com/skytech-alt/skyforge-exe"
